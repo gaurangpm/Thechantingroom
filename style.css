@@ -1059,15 +1059,15 @@ body.modal-open {
 
 /* Page background uses the texture, with a dark veil so text stays readable */
 [data-theme="violet"] body {
-  background: linear-gradient(rgba(20, 3, 34, 0.55), rgba(20, 3, 34, 0.55)), url("assets/texture-violet.jpg") center / cover no-repeat;
+  background: linear-gradient(rgba(20, 3, 34, 0.55), rgba(20, 3, 34, 0.55)), url("texture-violet.jpg") center / cover no-repeat;
 }
 
 [data-theme="green"] body {
-  background: linear-gradient(rgba(4, 26, 8, 0.55), rgba(4, 26, 8, 0.55)), url("assets/texture-green.jpg") center / cover no-repeat;
+  background: linear-gradient(rgba(4, 26, 8, 0.55), rgba(4, 26, 8, 0.55)), url("texture-green.jpg") center / cover no-repeat;
 }
 
 [data-theme="blue"] body {
-  background: linear-gradient(rgba(3, 18, 32, 0.55), rgba(3, 18, 32, 0.55)), url("assets/texture-blue.jpg") center / cover no-repeat;
+  background: linear-gradient(rgba(3, 18, 32, 0.55), rgba(3, 18, 32, 0.55)), url("texture-blue.jpg") center / cover no-repeat;
 }
 
 [data-theme="violet"] .hero,
